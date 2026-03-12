@@ -1,0 +1,3 @@
+release-assets/*.skill
+*.zip
+.DS_Store
